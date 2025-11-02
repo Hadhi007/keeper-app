@@ -1,8 +1,8 @@
 import '../styles/card.css';
-function Card() {
+function Card(props) {
     return (<div className='box-shodow'>
-        <h4>This is a Card Component</h4>
-        <p>This is a Card Component</p>
+        <h4>{props.title}</h4>
+        <p>{props.content}</p>
     </div>);
 }
 export default Card;
